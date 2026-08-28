@@ -1,0 +1,10 @@
+start->php_open stmt_list php_close
+php_open -> <?php
+php_close -> ?>
+stmt_list -> stmt stmt_list | epsilon
+stmt -> echo_stmt | assign_stmt
+echo_stmt -> echo expr;
+assign_stat -> var = expr;
+expr -> string | IDENTIFIER | var
+var -> $ IDENTIFIER
+string-> "STRING_CONSTANT"

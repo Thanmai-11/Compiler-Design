@@ -1,0 +1,15 @@
+# Compiled executables
+lexer
+parser
+php_parser
+a.out
+
+# Compiler output
+*.o
+lex.yy.c
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
